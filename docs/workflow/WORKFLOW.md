@@ -1,5 +1,7 @@
 # Multi-agent workflow
 
+> Start with `AGENTS.md` (who does what) and `docs/workflow/AGENT_PROTOCOL.md` (session start ritual, the tracking contract, owner-gated actions). This file is the detailed lifecycle.
+
 This is the operating manual for the Claude agents that build, integrate, test and release StockPilot AI.
 It lives in **both** repos (the backend copy is canonical; run `scripts/sync_workflow.sh` to refresh the frontend copy).
 A teammate (or a fresh Claude session) can resume from the repo alone: read `STATUS.md`, `TASKS.md`, `HANDOFF.md`.

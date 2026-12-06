@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Rejects commits that change code without updating docs/workflow/STATUS.md. Bypass for typo-level commits: SKIP_TRACKING=1 git commit ...
+[ "${SKIP_TRACKING:-0}" = "1" ] && exit 0
+root="$(git rev-parse --show-toplevel)"
+bash "$root/scripts/tracking_check.sh" staged || { echo "Update docs/workflow/STATUS.md (and SESSION_LOG.md), stage them, and commit again. (Rules: docs/workflow/AGENT_PROTOCOL.md §2)" >&2; exit 1; }

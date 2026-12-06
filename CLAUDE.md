@@ -5,6 +5,9 @@ This repo is the **backend** (FastAPI + Postgres). The web app lives in the sibl
 (`/Users/ranjithkumar/Desktop/MyMac/ReactProjects/stock_pilot_ai_web_app` on the owner's machine,
 `https://github.com/ranjithkumarb-vexe/stock_pilot_ai_web_app`).
 
+## Resuming work (any teammate, any Claude account)
+This repo is the project's memory. Run **`/resume`** (or say "resume the StockPilot workflow"): read `AGENTS.md`, `docs/workflow/AGENT_PROTOCOL.md`, `docs/workflow/STATUS.md` → "Resume here", `TASKS.md`, `HANDOFF.md`. The 13 agents in `.claude/agents/` each define their mission, don'ts and definition of done. **Before you stop, update the tracking files** (STATUS "Resume here", TASKS, VERIFICATION, SESSION_LOG): the `Stop` hook and `.githooks/pre-commit` enforce it (`git config core.hooksPath .githooks` once per clone). Never put secrets or personal data (including email addresses) in the repo.
+
 ## Read first, in this order
 1. `docs/workflow/STATUS.md` — where the project is right now (updated at the end of every work session)
 2. `docs/workflow/TASKS.md` — task board with dependencies and acceptance criteria
